@@ -5,6 +5,6 @@
 <title>Setup My App</title>
 </head>
 <body>
-<a style="font-size:100px"href="itms-services://?action=download-manifest&url=https://github.com/yahuihuang/App20220313Email/blob/main/App20220313Email/manifest.plist"> Install App20220313Email</a>
+<a style="font-size:100px" href="itms-services://?action=download-manifest&url=https://github.com/yahuihuang/App20220313Email/blob/main/App20220313Email/manifest.plist"> Install App20220313Email</a>
 </body>
 </html>
